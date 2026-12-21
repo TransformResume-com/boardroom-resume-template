@@ -1,2 +1,26 @@
-# boardroom-resume-template
-A one-page A4 resume for chief operating officers and other senior leaders with many years of line and board experience.
+# Boardroom Resume Template
+
+[Use this template on Transform Resume](https://www.transformresume.com/templates/boardroom-resume-template?ref=github)
+
+![Boardroom Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a298d7-0cdc-717b-b2fc-fbd8f48b5c9a/1797864804530.webp)
+
+[Download the sample PDF](boardroom-resume-template.pdf)
+
+## About this template
+
+A one-page A4 resume for chief operating officers and other senior leaders with many years of line and board experience. A letterhead header with the name in a serif and one line of contact opens a short leadership statement, then careers as short entries and a plain list of board and advisory roles. Serif headings with a clean sans body in a dark peacock, no photo, and it reads well in applicant tracking systems and in black and white.
+
+## What is Transform Resume
+
+A free resume builder with templates and an AI assistant.
+- Click any line on the page and type. The layout stays put.
+- Your PDF looks exactly like the page you see.
+- Chat with the AI to change your resume for you.
+- Set colors, fonts and spacing until it looks like you.
+- Free to start, no card required.
+
+## How to make a resume with this template
+
+1. Open [Transform Resume](https://www.transformresume.com/?ref=github).
+2. Pick Boardroom Resume Template in the template gallery.
+3. Add your own details in the editor. Export the PDF.
