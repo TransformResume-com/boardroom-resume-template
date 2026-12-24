@@ -10,6 +10,14 @@
 
 A one-page A4 resume for chief operating officers and other senior leaders with many years of line and board experience. A letterhead header with the name in a serif and one line of contact opens a short leadership statement, then careers as short entries and a plain list of board and advisory roles. Serif headings with a clean sans body in a dark peacock, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for chief operating officers and other senior leaders with many years of line and board experience.
+
+## Keywords
+
+Boardroom resume template, Boardroom resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
